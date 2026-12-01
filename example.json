@@ -1,0 +1,45 @@
+{
+  "request": {
+    "left": [
+      {
+        "key": "a",
+        "rows": 3
+      },
+      {
+        "key": "b",
+        "rows": 1
+      },
+      {
+        "key": null,
+        "rows": 2
+      }
+    ],
+    "right": [
+      {
+        "key": "a",
+        "rows": 2
+      },
+      {
+        "key": "c",
+        "rows": 4
+      },
+      {
+        "key": null,
+        "rows": 1
+      }
+    ]
+  },
+  "result": {
+    "inner_rows": "6",
+    "left_rows": "9",
+    "full_rows": "14",
+    "unmatched_left_rows": "3",
+    "unmatched_right_rows": "5",
+    "many_to_many": [
+      {
+        "key": "a",
+        "joined_rows": "6"
+      }
+    ]
+  }
+}
